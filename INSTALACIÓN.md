@@ -14,10 +14,10 @@
 6. Hacer clic en servers>seleccionar servidor>clic en start
 8. Abrir navegador y escribir http://localhost:8080/carwashadmin/login
 
-## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
+## ¿Cómo implementar la solución en producción en un ambiente local?
 1. Clic derecho en proyecto eclipse>exportar>warfile
 2. Copiar WAR en ApacheTomCat>webapps
-3. Iniciar TOMCAT
+3. Iniciar TOMCAT(asegurate de tener los permisos de administrador)
 4. Abrir navegador y escribir http://localhost:8080/carwashadmin/login
 
 
