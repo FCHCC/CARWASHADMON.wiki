@@ -1,4 +1,4 @@
-Configuración de proyecto:
+## Configuración de proyecto:
 
 1. Descargar el proyecto de github
 2. Exportar proyecto en eclipse oxygen
