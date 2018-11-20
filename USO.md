@@ -1,6 +1,6 @@
-# Sección de referencia para usuario final. Manual que se hará referencia para usuarios finales.
+# Manual para usuarios finales.
   ## Iniciar sesión
-   * Ingresar usuario y contraseña asignado
+   * Ingresar usuario: ADMN y contraseña:1234 
   ## Nueva Reserva
    * Clic nueva reserva>ingresar datos> aceptar
   ## Editar Reserva
@@ -10,9 +10,9 @@
   ## CERRAR SESION
    * Clic cerrar sesión 
 
-# Sección de referencia para usuario administrador.
+# Manual para usuario administrador.
   ## Iniciar sesión
-   * Ingresar usuario y contraseña de ADMN
+   * Ingresar usuario: ADMN y contraseña:1234 
   ## Nueva Reserva
    * Clic nueva reserva>ingresar datos> aceptar
   ## Editar Reserva
