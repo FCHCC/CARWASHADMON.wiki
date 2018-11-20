@@ -1,6 +1,6 @@
 # Requerimientos
 
-El ambiente de desarrollo:
+## El ambiente de desarrollo:
 
 * Eclipse IDE OXYGEN 
 * Maven 
@@ -8,13 +8,13 @@ El ambiente de desarrollo:
 * Apache Tomcat V8.0
 * Git
 
-##PROPIEDADES DEL PROYECTO 
+## PROPIEDADES DEL PROYECTO 
 * Apache Tomcat V8.0
 * Java JDK 8 
 * SpringFramework Security 4.0.4.Release
 * Spring Framework 5.0.3
 
-##DEPENDENCIAS
+## DEPENDENCIAS
 
 * Javaee-api
 
@@ -38,7 +38,7 @@ El ambiente de desarrollo:
 
 * itextpdf
 
-##PLUGINS
+## PLUGINS
 * maven-compiler-plugin
 * maven-war-plugin
 
