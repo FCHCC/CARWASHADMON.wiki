@@ -1,4 +1,4 @@
-Si quieres contribuir en este proyecto debes seguir los siguientes pasos:
+### Si quieres contribuir en este proyecto debes seguir los siguientes pasos:
 
 1.-  Haz un fork de este repositorio (Hacer click en el boton que dice fork) y hacer clic en _fork to_ (nombre de tu cuenta de github)
 
